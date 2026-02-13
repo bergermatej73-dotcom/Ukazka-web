@@ -1,2 +1,2 @@
 # Ukazka-web
-ukázka webu
+Popis webu
